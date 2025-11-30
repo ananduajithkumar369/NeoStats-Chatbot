@@ -1,0 +1,7 @@
+# Don't upload virtual environments
+venv/
+.env
+.env.local
+__pycache__/
+*.pyc
+*.npy
